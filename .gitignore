@@ -1,0 +1,15 @@
+# VSCode
+/.vscode
+
+# Executables
+snake
+*.out
+*.exe
+
+# Object files
+*.o
+*.obj
+
+# macOS
+.DS_Store
+
